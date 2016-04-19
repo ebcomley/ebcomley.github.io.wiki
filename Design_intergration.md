@@ -4,6 +4,8 @@
 
 Recommended if you are going to release your development to production. Using this method will give you bootstrap, font-awesome and USW branding. Using Sass provides you with the option to easily add overrides in the absence of designer availability.
 
+Recommended designer input before going to production. A specific optimised scss file should be provided. 
+
 **Option 2. [Forget sass and use grunt to copy styles][4a8156da]**
 
 
